@@ -1,0 +1,19 @@
+
+.sui-share-dialog { max-width:520px; gap:16px; }
+.sui-share-dialog .sui-dialog-title { font-size:15px; }
+.sui-share-add { display:flex; align-items:center; gap:8px; }
+.sui-share-add-input { flex:1 1 auto; min-width:0; }
+.sui-share-error { margin:0; color:${t.destructive}; font-size:${t.fontSizeCompact}; }
+.sui-share-section { min-width:0; display:grid; gap:6px; }
+.sui-share-heading { margin:0; color:${t.cardForeground}; font-size:13px; font-weight:650; }
+.sui-share-people { min-width:0; max-height:280px; overflow:auto; display:grid; gap:2px; margin:0; padding:0; list-style:none; }
+.sui-share-person { min-width:0; min-height:40px; display:flex; align-items:center; gap:10px; }
+.sui-share-person .sui-avatar, .sui-share-general-icon { width:28px; height:28px; font-size:12px; }
+.sui-share-name { flex:1 1 auto; min-width:0; overflow:hidden; color:${t.foreground}; font-size:13px; text-overflow:ellipsis; white-space:nowrap; }
+.sui-share-owner { padding:0 10px; color:${t.mutedForeground}; font-size:${t.fontSizeCompact}; }
+.sui-share-quiet { border-color:transparent; background:transparent; }
+.sui-share-general { min-width:0; display:flex; align-items:center; gap:10px; }
+.sui-share-general-icon { flex:none; display:inline-flex; align-items:center; justify-content:center; border-radius:${t.radiusFull}; background:${t.surface2}; color:${t.mutedForeground}; }
+.sui-share-general-icon[data-general='link'] { background:${t.primarySoft}; color:${t.primary}; }
+.sui-share-general-controls { flex:1 1 auto; min-width:0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; }
+.sui-share-footer { justify-content:space-between; }

@@ -1,0 +1,12 @@
+
+.sui-dir { min-width:0; }
+.sui-dir-list { margin:0; padding:0; list-style:none; }
+.sui-dir-row { min-width:0; border-bottom:1px solid ${t.border}; }
+.sui-dir-row:last-child { border-bottom:none; }
+.sui-dir-link { min-width:0; display:flex; align-items:center; gap:10px; padding:8px 14px; color:${t.foreground}; font-size:13px; text-decoration:none; transition:background-color .12s ease, border-color .12s ease, color .12s ease; }
+.sui-dir-link:hover { background:${t.hoverSubtle}; }
+.sui-dir-link:hover .sui-dir-name { color:${t.primary}; text-decoration:underline; }
+.sui-dir-link:focus-visible { outline:2px solid ${t.ringBorder}; outline-offset:-2px; }
+.sui-dir-icon { flex:none; width:16px; height:16px; color:${t.mutedForeground}; }
+.sui-dir-name { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.sui-dir-empty { padding:14px; color:${t.mutedForeground}; font-size:13px; }

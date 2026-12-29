@@ -1,0 +1,6 @@
+
+.sui-kpi { min-width:0; display:grid; gap:4px; padding:14px; border:1px solid ${t.border}; border-radius:${t.radius}; background:${t.card}; box-shadow:${t.shadow2}; }
+/* The KPI numeral is the one sanctioned 700 weight in the system. */
+.sui-kpi-value { color:${t.foreground}; font-size:20px; font-weight:700; font-variant-numeric:tabular-nums; }
+.sui-kpi-label { color:${t.mutedForeground}; font-size:11px; font-weight:650; text-transform:uppercase; letter-spacing:.05em; }
+.sui-kpi-hint { color:${t.textFaint}; font-size:11px; }

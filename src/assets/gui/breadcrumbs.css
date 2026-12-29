@@ -1,0 +1,12 @@
+
+.sui-breadcrumbs { min-width:0; max-width:100%; font-size:13px; }
+.sui-breadcrumbs-list { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin:0; padding:0; list-style:none; }
+.sui-breadcrumbs-item { max-width:100%; display:inline-flex; align-items:center; gap:4px; min-width:0; }
+.sui-breadcrumbs-separator { color:${t.mutedForeground}; }
+.sui-breadcrumbs-link { color:${t.primary}; text-decoration:none; border-radius:${t.radiusControl}; overflow-wrap:anywhere; }
+.sui-breadcrumbs-link:hover { text-decoration:underline; }
+.sui-breadcrumbs-link:focus-visible { outline:none; border-color:${t.ringBorder}; box-shadow:0 0 0 3px ${t.ring}; }
+@media (max-width:960px) {
+  .sui-breadcrumbs-link { display:inline-flex; align-items:center; min-height:${t.controlHeight}; min-width:32px; }
+}
+.sui-breadcrumbs-current { color:${t.foreground}; font-weight:650; overflow-wrap:anywhere; }

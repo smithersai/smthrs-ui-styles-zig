@@ -1,0 +1,36 @@
+
+.sui-card { min-width:0; display:grid; align-content:start; gap:10px; padding:14px; border:1px solid ${t.border}; border-radius:${t.radius}; background:${t.card}; color:${t.cardForeground}; box-shadow:${t.shadow2}; }
+.sui-card[role='button'] { cursor:pointer; transition:background-color .12s ease, border-color .12s ease, color .12s ease; }
+.sui-card[role='button']:hover { background:${t.secondary}; }
+.sui-card[role='button']:focus-visible { outline:2px solid ${t.ringBorder}; outline-offset:2px; border-color:${t.ringBorder}; box-shadow:0 0 0 3px ${t.ring}; }
+.sui-card-header { min-width:0; display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.sui-card-title { min-width:0; color:${t.cardForeground}; font-size:13px; font-weight:650; }
+.sui-card-description { min-width:0; color:${t.mutedForeground}; font-size:12px; line-height:1.45; }
+.sui-card-action { display:flex; align-items:center; gap:8px; flex:none; }
+.sui-card-content { min-width:0; display:grid; align-content:start; gap:8px; }
+.sui-card-footer { min-width:0; display:flex; align-items:center; gap:8px; }
+/* Workbench chrome sits flush in the page column: a resting shadow, so no clipping container cuts a wide one. */
+.sui-pane-frame, .sui-frame-scrubber { box-shadow:${t.shadow1}; }
+.sui-pane-frame-header { row-gap:6px; padding-bottom:10px; border-bottom:1px solid ${t.border}; }
+.sui-pane-frame-heading { flex:1 1 auto; flex-wrap:wrap; overflow-wrap:anywhere; min-width:0; display:flex; align-items:center; gap:8px; }
+.sui-pane-frame-heading .sui-card-title { margin:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.sui-pane-frame-controls { flex:none; max-width:100%; display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:6px; margin-inline-start:auto; }
+.sui-pane-frame :is(.sui-card-header, .sui-card-action, .sui-card-footer) { max-width:100%; flex-wrap:wrap; }
+.sui-pane-frame, .sui-pane-frame :is(.sui-card, .sui-card-content) { grid-template-columns:minmax(0, 1fr); overflow-wrap:anywhere; }
+.sui-fork-badge a:focus-visible, .sui-pane-frame :where(a, button:not(.sui-button), summary, [tabindex='0']):focus-visible { outline:2px solid ${t.ringBorder}; outline-offset:2px; }
+.sui-fork-badge { display:inline-flex; align-items:center; flex-wrap:wrap; gap:6px; min-width:0; max-width:100%; overflow-wrap:anywhere; color:${t.mutedForeground}; font-size:${t.fontSizeCompact}; }
+.sui-fork-badge a { color:${t.primary}; }
+.sui-pane-frame-controls .sui-button, .sui-frame-scrubber .sui-button { white-space:nowrap; }
+.sui-frame-scrubber { display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:8px 12px; }
+.sui-frame-scrubber input[type=range] { flex:1 1 120px; min-width:min(100%, 120px); height:${t.controlHeight}; margin:0; appearance:none; background:none; accent-color:${t.primary}; cursor:pointer; }
+.sui-frame-scrubber input[type=range]::-webkit-slider-runnable-track { height:6px; border-radius:${t.radiusFull}; background:linear-gradient(${t.primary}, ${t.primary}) 0 / calc(8px + var(--sui-fill, 0) * (100% - 16px)) 100% no-repeat, ${t.surface2}; outline:1px solid ${t.textFaint}; }
+.sui-frame-scrubber input[type=range]::-moz-range-track { height:6px; border-radius:${t.radiusFull}; background:linear-gradient(${t.primary}, ${t.primary}) 0 / calc(8px + var(--sui-fill, 0) * (100% - 16px)) 100% no-repeat, ${t.surface2}; outline:1px solid ${t.textFaint}; }
+.sui-frame-scrubber input[type=range]::-webkit-slider-thumb { appearance:none; margin-top:-5px; box-sizing:border-box; width:16px; height:16px; border:2px solid ${t.card}; border-radius:${t.radiusFull}; background:${t.primary}; box-shadow:0 0 0 1px ${t.primary}, var(--sui-thumb-halo, ${t.shadow1}); }
+.sui-frame-scrubber input[type=range]::-moz-range-thumb { box-sizing:border-box; width:16px; height:16px; border:2px solid ${t.card}; border-radius:${t.radiusFull}; background:${t.primary}; box-shadow:0 0 0 1px ${t.primary}, var(--sui-thumb-halo, ${t.shadow1}); }
+.sui-frame-scrubber input[type=range]:enabled:is(:hover, :focus-visible) { --sui-thumb-halo:0 0 0 6px ${t.ring}; }
+.sui-frame-scrubber input[type=range]:disabled { cursor:not-allowed; opacity:.5; }
+.sui-frame-scrubber input[type=range]:focus-visible { outline:2px solid ${t.ringBorder}; outline-offset:2px; border-radius:${t.radiusControl}; }
+@media (max-width:640px) {
+  .sui-pane-frame-controls .sui-kbd, .sui-frame-scrubber .sui-kbd { display:none; }
+  .sui-frame-scrubber input[type=range] { flex-basis:96px; min-width:min(100%, 96px); }
+}

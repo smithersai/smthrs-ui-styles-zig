@@ -1,0 +1,13 @@
+.{
+    .name = .smthrs_ui_styles,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x432d4762aba0085f,
+    .dependencies = .{
+        .smthrs_ui_css = .{
+            .url = "https://github.com/smithersai/smthrs-ui-css-zig/archive/dc9332aef0818e94f11e1025e8bcc477af1ae821.tar.gz",
+            .hash = "smthrs_ui_css-0.1.0-69y6Wtj1AADqfXurlm6FnGC-zfPetaSC3lYj1P3EG96_",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "tests", "tools", "LICENSE", "README.md", "CHANGELOG.md" },
+}

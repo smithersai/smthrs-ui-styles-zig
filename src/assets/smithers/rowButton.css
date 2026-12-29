@@ -1,0 +1,7 @@
+
+.sui-row-button { min-width:0; display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; padding:10px 12px; border:1px solid ${t.border}; border-radius:${t.radius}; background:${t.card}; color:${t.foreground}; font:inherit; font-size:13px; text-align:left; cursor:pointer; box-shadow:${t.shadow1}; transition:background-color .12s ease, border-color .12s ease, color .12s ease; }
+.sui-row-button:hover { background:${t.secondary}; }
+.sui-row-button:active:not(:disabled) { background:color-mix(in srgb, ${t.foreground} 6%, ${t.secondary}); }
+.sui-row-button:focus-visible { outline:2px solid ${t.ringBorder}; outline-offset:2px; border-color:${t.ringBorder}; box-shadow:0 0 0 3px ${t.ring}; }
+.sui-row-button[data-active='true'] { background:${t.secondary}; border-color:color-mix(in srgb, ${t.primary} 40%, transparent); box-shadow:inset 2px 0 0 ${t.primary}, ${t.shadow1}; }
+.sui-row-button:disabled { cursor:not-allowed; opacity:.45; }

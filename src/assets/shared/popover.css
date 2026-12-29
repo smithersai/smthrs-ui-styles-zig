@@ -1,0 +1,2 @@
+
+.sui-popover-content { z-index:50; min-width:220px; max-width:calc(100vw - 32px); padding:8px; border:1px solid ${t.border}; border-radius:${t.radius}; background:${t.popover}; color:${t.popoverForeground}; box-shadow:${t.shadow3}; outline:none; }

@@ -1,0 +1,10 @@
+
+.sui-dialog-overlay { position:fixed; inset:0; z-index:50; background:color-mix(in srgb, rgb(${t.shadowRgb}) 45%, transparent); -webkit-backdrop-filter:blur(2px); backdrop-filter:blur(2px); }
+.sui-dialog-content { position:fixed; top:50%; left:50%; transform:translate(-50%, -50%); z-index:50; display:grid; gap:10px; width:calc(100vw - 32px); max-width:480px; max-height:calc(100vh - 48px); overflow:auto; padding:16px; border:1px solid ${t.border}; border-radius:${t.radius}; background:${t.card}; color:${t.cardForeground}; box-shadow:${t.shadow3}; }
+.sui-dialog-header { min-width:0; display:grid; gap:4px; padding-right:28px; }
+.sui-dialog-title { color:${t.cardForeground}; font-size:13px; font-weight:650; }
+.sui-dialog-description { color:${t.mutedForeground}; font-size:${t.fontSizeCompact}; line-height:1.45; }
+.sui-dialog-footer { display:flex; align-items:center; justify-content:flex-end; gap:8px; flex-wrap:wrap; }
+.sui-dialog-close { position:absolute; top:10px; right:10px; display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; border:1px solid transparent; border-radius:${t.radiusControl}; background:transparent; color:${t.mutedForeground}; font:inherit; cursor:pointer; transition:background-color .12s ease, border-color .12s ease, color .12s ease; }
+.sui-dialog-close:hover { background:${t.secondary}; color:${t.foreground}; }
+.sui-dialog-close:focus-visible { outline:none; border-color:${t.ringBorder}; box-shadow:0 0 0 3px ${t.ring}; }

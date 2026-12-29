@@ -1,0 +1,2 @@
+
+.sui-tooltip-content { z-index:60; max-width:320px; padding:4px 8px; border-radius:${t.radiusControl}; background:${t.inverseBg}; color:${t.inverseText}; font-size:11px; line-height:1.4; box-shadow:${t.shadow2}; }

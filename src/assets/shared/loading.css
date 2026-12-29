@@ -1,0 +1,13 @@
+
+@keyframes sui-loading-appear { from { opacity:0; } to { opacity:1; } }
+.sui-loading-bar { position:fixed; top:0; right:0; left:0; z-index:60; height:2px; overflow:hidden; pointer-events:none; opacity:0; transition:opacity .2s ease; }
+.sui-loading-bar[data-placement='inline'] { position:absolute; z-index:1; }
+.sui-loading-bar[data-state='loading'] { --motion-hold:300ms; opacity:1; transition:opacity .15s ease 300ms; }
+/* A bar that mounts already loading (a button's) waits too. */
+@starting-style { .sui-loading-bar[data-state='loading'] { opacity:0; } }
+.sui-loading-bar::before { content:''; position:absolute; inset:0; transform-origin:left center; background:${t.primary}; animation:sui-loading-sweep 1.4s cubic-bezier(.4, 0, .2, 1) infinite; }
+.sui-loading-bar[data-state='idle']::before { animation-play-state:paused; }
+@keyframes sui-loading-sweep { from { transform:translateX(-40%) scaleX(.4); } to { transform:translateX(100%) scaleX(.4); } }
+.sui-skeleton { --motion-hold:300ms; display:block; min-height:14px; border-radius:${t.radiusControl}; background-color:color-mix(in srgb, ${t.mutedForeground} 14%, transparent); animation:sui-loading-appear .2s ease-out 300ms both, sui-skeleton-pulse 1.6s ease-in-out 500ms infinite; }
+@keyframes sui-skeleton-pulse { 50% { background-color:color-mix(in srgb, ${t.mutedForeground} 8%, transparent); } }
+.sui-link-intent { display:contents; }

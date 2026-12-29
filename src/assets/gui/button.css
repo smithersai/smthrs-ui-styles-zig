@@ -1,0 +1,41 @@
+
+.sui-button { min-height:${t.controlHeight}; display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:0 12px; border:1px solid ${t.input}; border-radius:${t.radiusControl}; background:${t.card}; color:${t.foreground}; font:inherit; font-size:13px; text-decoration:none; cursor:pointer; white-space:nowrap; user-select:none; transition:background-color .12s ease, border-color .12s ease, color .12s ease; }
+.sui-button:hover:where(:not(:disabled, [aria-disabled='true'])) { background:${t.secondary}; }
+.sui-button:active:not(:disabled):where(:not([aria-disabled='true'])) { background:color-mix(in srgb, ${t.foreground} 6%, ${t.secondary}); }
+.sui-button:focus-visible { outline:2px solid ${t.ringBorder}; outline-offset:2px; border-color:${t.ringBorder}; box-shadow:0 0 0 3px ${t.ring}; }
+@media (forced-colors: active) {
+  .sui-button:focus-visible { outline-color:Highlight; }
+}
+.sui-button:disabled, .sui-button[aria-disabled='true'] { cursor:not-allowed; opacity:.45; }
+/* A loading button holds its label; its LoadingBar runs along the top edge (loadingCss). */
+.sui-button[aria-busy='true'] { position:relative; overflow:hidden; }
+.sui-button svg { flex:none; }
+.sui-button-default { border-color:color-mix(in srgb, ${t.primary} 40%, transparent); background:color-mix(in srgb, ${t.primary} 10%, ${t.card}); color:${t.primary}; font-weight:650; }
+.sui-button-default:hover:where(:not(:disabled, [aria-disabled='true'])) { background:color-mix(in srgb, ${t.primary} 10%, ${t.card}); border-color:color-mix(in srgb, ${t.primary} 65%, transparent); }
+.sui-button-default:active:not(:disabled):where(:not([aria-disabled='true'])) { background:color-mix(in srgb, ${t.primary} 10%, ${t.card}); border-color:color-mix(in srgb, ${t.primary} 65%, transparent); box-shadow:inset 0 1px 2px color-mix(in srgb, ${t.foreground} 20%, transparent); }
+.sui-button-default:active:not(:disabled):where(:not([aria-disabled='true'])):focus-visible { box-shadow:0 0 0 3px ${t.ring}, inset 0 1px 2px color-mix(in srgb, ${t.foreground} 20%, transparent); }
+.sui-button-solid { border-color:${t.primary}; background:${t.primary}; color:${t.primaryForeground}; font-weight:650; }
+.sui-button-solid:hover:where(:not(:disabled, [aria-disabled='true'])) { background:color-mix(in srgb, ${t.primary} 88%, ${t.foreground}); }
+.sui-button-solid:active:not(:disabled):where(:not([aria-disabled='true'])) { background:color-mix(in srgb, ${t.primary} 80%, ${t.foreground}); }
+.sui-button-secondary { border-color:transparent; background:${t.secondary}; color:${t.foreground}; }
+.sui-button-secondary:hover:where(:not(:disabled, [aria-disabled='true'])) { background:color-mix(in srgb, ${t.foreground} 6%, ${t.secondary}); }
+.sui-button-secondary:active:not(:disabled):where(:not([aria-disabled='true'])) { background:color-mix(in srgb, ${t.foreground} 10%, ${t.secondary}); }
+/* Intentionally empty: the base .sui-button IS the outline look; the
+   variant class exists so consumers can target it. Do not clean up. */
+.sui-button-outline { }
+.sui-button-ghost { border-color:transparent; background:transparent; }
+.sui-button-ghost:hover:where(:not(:disabled, [aria-disabled='true'])) { background:${t.secondary}; }
+.sui-button-ghost:active:not(:disabled):where(:not([aria-disabled='true'])) { background:color-mix(in srgb, ${t.foreground} 6%, ${t.secondary}); }
+.sui-button-destructive { border-color:color-mix(in srgb, ${t.destructive} 38%, transparent); background:${t.card}; color:${t.destructive}; }
+.sui-button-destructive:hover:where(:not(:disabled, [aria-disabled='true'])) { background:color-mix(in srgb, ${t.destructive} 8%, ${t.card}); }
+.sui-button-destructive:active:not(:disabled):where(:not([aria-disabled='true'])) { background:color-mix(in srgb, ${t.destructive} 14%, ${t.card}); }
+.sui-button-link { min-height:auto; border:none; padding:0; background:transparent; color:${t.primary}; text-decoration:underline; text-underline-offset:3px; }
+.sui-button-link:hover:where(:not(:disabled, [aria-disabled='true'])) { background:transparent; text-decoration-thickness:2px; }
+.sui-button-link:active:not(:disabled):where(:not([aria-disabled='true'])) { background:transparent; }
+.sui-button-sm { min-height:26px; padding:0 8px; font-size:12px; }
+.sui-button-lg { min-height:38px; padding:0 16px; }
+.sui-button-icon-size { min-height:${t.controlHeight}; width:32px; padding:0; }
+@media (max-width:960px) {
+  .sui-button { min-width:32px; min-height:${t.controlHeight}; white-space:normal; }
+  .sui-button-lg { min-height:max(38px, ${t.controlHeight}); }
+}

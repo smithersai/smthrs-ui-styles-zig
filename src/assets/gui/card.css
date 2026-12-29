@@ -1,0 +1,11 @@
+
+.sui-card { min-width:0; display:grid; align-content:start; gap:10px; padding:14px; border:1px solid ${t.border}; border-radius:${t.radius}; background:${t.card}; color:${t.cardForeground}; box-shadow:${t.shadow2}; }
+.sui-card[role='button'] { cursor:pointer; transition:background-color .12s ease, border-color .12s ease, color .12s ease; }
+.sui-card[role='button']:hover { background:${t.secondary}; }
+.sui-card[role='button']:focus-visible { outline:none; border-color:${t.ringBorder}; box-shadow:0 0 0 3px ${t.ring}; }
+.sui-card-header { min-width:0; display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.sui-card-title { min-width:0; color:${t.cardForeground}; font-size:13px; font-weight:650; }
+.sui-card-description { min-width:0; color:${t.mutedForeground}; font-size:12px; line-height:1.45; }
+.sui-card-action { display:flex; align-items:center; gap:8px; flex:none; }
+.sui-card-content { min-width:0; display:grid; align-content:start; gap:8px; }
+.sui-card-footer { min-width:0; display:flex; align-items:center; gap:8px; }

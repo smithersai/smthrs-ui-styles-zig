@@ -1,0 +1,18 @@
+
+.sui-ref-picker { display:inline-flex; min-width:0; }
+.sui-ref-picker-trigger { max-width:240px; }
+.sui-ref-picker-icon { flex:none; width:14px; height:14px; }
+.sui-ref-picker-current { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-family:${t.fontMono}; font-size:${t.fontSizeCompact}; }
+.sui-ref-picker-panel { width:300px; display:grid; gap:8px; }
+.sui-ref-picker-filter { width:100%; }
+.sui-ref-picker-list { max-height:280px; margin:0; padding:0; list-style:none; overflow-y:auto; }
+.sui-ref-picker-item { min-width:0; display:flex; align-items:center; gap:8px; padding:6px 8px; border-radius:${t.radiusControl}; color:${t.foreground}; font-size:13px; text-decoration:none; transition:background-color .12s ease, border-color .12s ease, color .12s ease; }
+.sui-ref-picker-item:hover { background:${t.hoverSubtle}; }
+.sui-ref-picker-item:focus-visible { outline:none; border-color:${t.ringBorder}; box-shadow:0 0 0 3px ${t.ring}; }
+.sui-ref-picker-item[aria-current='true'] { font-weight:650; }
+.sui-ref-picker-name { flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.sui-ref-picker-sha { flex:none; color:${t.mutedForeground}; font-family:${t.fontMono}; font-size:${t.fontSizeCompact}; }
+.sui-ref-picker-note { padding:8px; color:${t.mutedForeground}; font-size:13px; }
+/* Branches and tags still loading: rows the size of the list's, in its place. */
+.sui-ref-picker-loading { display:grid; gap:4px; padding:4px 8px; }
+.sui-ref-picker-skeleton { height:19.5px; width:70%; }

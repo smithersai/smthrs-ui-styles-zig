@@ -1,0 +1,4 @@
+
+.sui-separator { flex:none; background:${t.border}; }
+.sui-separator[data-orientation='horizontal'] { height:1px; width:100%; }
+.sui-separator[data-orientation='vertical'] { width:1px; align-self:stretch; }

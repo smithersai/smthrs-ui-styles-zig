@@ -1,0 +1,6 @@
+
+.sui-empty { min-width:0; display:grid; justify-items:center; gap:6px; padding:24px; color:${t.mutedForeground}; text-align:center; }
+.sui-empty-icon { color:${t.textFaint}; }
+.sui-empty-title { color:${t.foreground}; font-size:13px; font-weight:650; }
+.sui-empty-description { color:${t.mutedForeground}; font-size:${t.fontSizeCompact}; line-height:1.45; max-width:420px; }
+.sui-empty-action { margin-top:6px; }

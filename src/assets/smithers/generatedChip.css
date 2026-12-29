@@ -1,0 +1,10 @@
+
+.sui-generated-chip { border:none; font:inherit; cursor:pointer; }
+.sui-generated-chip:focus-visible { outline:2px solid ${t.ringBorder}; outline-offset:2px; }
+.sui-generated-links { display:grid; gap:6px; margin:0; padding:4px; list-style:none; font-size:13px; }
+.sui-generated-row { display:grid; grid-template-columns:72px minmax(0, 1fr); align-items:baseline; gap:8px; }
+.sui-generated-label { color:${t.mutedForeground}; }
+.sui-generated-row code { overflow-wrap:anywhere; font-family:${t.fontMono}; font-size:${t.fontSizeCompact}; }
+.sui-generated-row a { overflow-wrap:anywhere; color:${t.primary}; text-decoration:none; }
+.sui-generated-row a:hover { text-decoration:underline; }
+.sui-generated-row a:focus-visible { outline:2px solid ${t.ringBorder}; outline-offset:2px; }
